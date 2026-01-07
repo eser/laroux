@@ -1,0 +1,54 @@
+{
+  "name": "laroux",
+  "version": "3.0.0",
+  "description": "Zero-configuration React Server Components on Deno 2.x. Modern, simple, and built with cutting-edge technology.",
+  "keywords": [
+    "laroux",
+    "larouxjs",
+    "laroux.js",
+    "react",
+    "rsc",
+    "react-server-components",
+    "deno",
+    "framework",
+    "typescript"
+  ],
+  "author": "Eser Ozvataf",
+  "homepage": "https://laroux.now",
+  "bugs": {
+    "url": "https://github.com/eser/laroux/issues",
+    "email": "eser@acikyazilim.com"
+  },
+  "license": "Apache-2.0",
+  "contributors": [
+    {
+      "name": "Eser Ozvataf",
+      "email": "eser@ozvataf.com",
+      "url": "http://eser.ozvataf.com/"
+    }
+  ],
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/eser/laroux.git"
+  },
+  "scripts": {
+    "dev": "deno run -A --unstable-bundle jsr:@eser/cli laroux dev",
+    "build": "deno run -A --unstable-bundle jsr:@eser/cli laroux build",
+    "serve": "deno run -A --unstable-bundle jsr:@eser/cli laroux serve"
+  },
+  "dependencies": {
+    "@eser/laroux-server": "npm:@jsr/eser__laroux-server@^4.0.43",
+    "@eser/laroux": "npm:@jsr/eser__laroux@^4.0.43",
+    "@eser/laroux-react": "npm:@jsr/eser__laroux-react@^4.0.43",
+    "@eser/logging": "npm:@jsr/eser__logging@^4.0.43",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "tailwindcss": "^4.1.18",
+    "lucide-react": "^0.562.0",
+    "shiki": "^3.21.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.7"
+  }
+}

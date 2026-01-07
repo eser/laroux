@@ -1,0 +1,31 @@
+{
+  "nodeModulesDir": "auto",
+  "lint": {
+    "rules": {
+      "tags": [
+        "recommended"
+      ],
+      "exclude": [
+        "no-explicit-any"
+      ]
+    }
+  },
+  "imports": {
+    "@eser/laroux-server": "jsr:@eser/laroux-server@^4.0.43",
+    "@eser/laroux": "jsr:@eser/laroux@^4.0.43",
+    "@eser/laroux-react": "jsr:@eser/laroux-react@^4.0.43",
+    "@eser/logging": "jsr:@eser/logging@^4.0.43",
+    "react": "npm:react@^19.2.3",
+    "react-dom": "npm:react-dom@^19.2.3",
+    "tailwindcss": "npm:tailwindcss@^4.1.18",
+    "lucide-react": "npm:lucide-react@^0.562.0",
+    "shiki": "npm:shiki@^3.21.0",
+    "@/": "./src/"
+  },
+  "exclude": [
+    ".claude/",
+    ".git/",
+    "dist/",
+    "node_modules/"
+  ]
+}

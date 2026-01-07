@@ -1,0 +1,10 @@
+{
+  "name": "laroux",
+  "displayName": "Laroux",
+  "version": "3.0.0",
+  "description": "A modern React Server Components framework powered by Deno",
+  "author": "Eser Ozvataf",
+  "license": "Apache-2.0",
+  "repository": "https://github.com/eser/laroux",
+  "homepage": "https://laroux.now"
+}
